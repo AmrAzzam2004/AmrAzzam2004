@@ -1,109 +1,86 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Software%20Engineer%20in%20Progress&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Tomorrow's%20Solutions%20Today&descAlignY=58&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Amr%20Azzam&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Python%20%C2%B7%20PHP%20%C2%B7%20Java&descAlignY=58&descSize=16" />
 
-<!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%F0%9F%8E%93;Full-Stack+Developer+%F0%9F%9A%80;Mobile+App+Enthusiast+%F0%9F%93%B1;Always+Learning%2C+Always+Building+%F0%9F%94%A5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student+at+SUTech;Backend+Developer+(Flask+%C2%B7+Spring+Boot+%C2%B7+PHP);REST+APIs+%2B+Databases" alt="Typing SVG" />
 </a>
 
-<br/>
-
-<!-- Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/Amr%20Azzam-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/amr-azzam-04605a2b6/)
-[![GitHub](https://img.shields.io/badge/AmrAzzam2004-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmrAzzam2004)
-[![Gmail](https://img.shields.io/badge/amrazzam2444@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amrazzam2444@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amr%20Azzam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amr-azzam-04605a2b6/)
+[![Email](https://img.shields.io/badge/Email-amrazzam2444%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amrazzam2444@gmail.com)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👋 About me
 
-> *"Driven by curiosity, powered by code."*
+I'm a **Computer Science Technology student at Elsewedy University of Technology (SUTech)** in Cairo, graduating in **June 2027**, and I'm aiming for **junior backend developer** roles.
 
-I'm a passionate **Computer Science student** at **Elsewedy University of Technology – SUT**, dedicated to building robust, scalable, and user-friendly applications. I thrive at the intersection of clean code and great user experiences.
+I build **REST APIs and database-driven applications** with Python (Flask), PHP and Java, and I've worked with MySQL, PostgreSQL, SQLite and Firebase.
 
-- 🏛️ **University:** Elsewedy University of Technology – SUT
-- 🎯 **Goal:** Growing into a well-rounded Software Engineer
-- 🔭 **Currently exploring:** Backend architecture & cross-platform mobile development
-- 💡 **I believe in:** Writing code that humans can read, not just machines
-- 🌍 **Based in:** Egypt
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### 🌐 Web Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![AngularJS](https://img.shields.io/badge/AngularJS-E23237?style=for-the-badge&logo=angularjs&logoColor=white)
-
-### ⚙️ Backend & Frameworks
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-
-### 🎨 Design & Tools
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+- 💼 **Internships:** Elsewedy Electric (IT), NAID (game and VR development), e-finance (Spring Boot and web development)
+- 🌱 **Currently learning:** Java Spring Boot, by building a REST API for a blogging app
+- 🤝 **I enjoy:** teamwork and leading team projects
+- 🌍 **Languages:** Arabic (native), English (very good), German (fair)
 
 ---
 
-## 🌱 Currently Learning
+## 🚀 Featured projects
 
-- 🏗️ **System Design** – Scalable architecture patterns
-- ☁️ **Cloud Deployment** – Docker & CI/CD pipelines  
-- 🧠 **Data Structures & Algorithms** – Sharpening problem-solving
-
----
-
-## 💼 Core Competencies
-
-| Area | Skills |
-|------|--------|
-| 🖥️ **Frontend** | React, AngularJS, HTML/CSS |
-| 📱 **Mobile** | Flutter (cross-platform) |
-| ⚙️ **Backend** | Spring Boot, PHP |
-| 🗄️ **Databases** | MySQL, Oracle Database |
-| 🎨 **Design** | Figma, Responsive UI |
-| 🔧 **DevOps** | Git, GitHub, Version Control |
+| Project | What it does | Tech |
+|---|---|---|
+| [**HealthX**](https://github.com/AmrAzzam2004/HealthX) | Real-time ECG monitoring: an ESP32 sends ECG, heart-rate, SpO₂ and temperature readings to a Flask REST API, which classifies each heartbeat with a Random Forest model and shows live dashboards on the web and in a Flutter app | Flask, MySQL, REST API, scikit-learn, Flutter |
+| [**SecureShop**](https://github.com/AmrAzzam2004/secureshop_SS) | An online shop protected against SQL injection, XSS, CSRF, IDOR and brute-force attacks, checked by 30 automated tests | Flask, SQLAlchemy, SQLite, pytest |
+| [**Club Connect**](https://github.com/AmrAzzam2004/Club-Project) | A student clubs platform with login, club search and follows, events, likes, comments and membership roles | PHP, MySQL |
+| [**Fitness Tracker**](https://github.com/AmrAzzam2004/Fitness_tracker_app) | A cross-platform fitness app with workout tracking, progress charts, meal plans, challenges and a social feed | Flutter, Firebase |
+| [**Cinema Management System**](https://github.com/AmrAzzam2004/Cinema-Project) | A desktop app with admin and user roles for managing movies and users and buying tickets | Java, JDBC, MySQL |
+| [**Car Plate Recognition**](https://github.com/AmrAzzam2004/Car-Plate-Recognition-System) | License-plate detection using a CNN built from scratch and a MobileNetV2 transfer-learning model | Python, TensorFlow, OpenCV |
 
 ---
 
-## 📫 Let's Connect
+## 🛠️ Tech stack
 
-<div align="center">
+**Backend**
 
-*I'm always open to collaborating on interesting projects, internship opportunities, or just a good tech conversation!*
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
-[![LinkedIn](https://img.shields.io/badge/Amr%20Azzam-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/amr-azzam-04605a2b6/)
-[![Email](https://img.shields.io/badge/amrazzam2444@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amrazzam2444@gmail.com)
+**Databases**
 
-</div>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+**Other**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## 📜 Certificates
+
+- **Mastering C & C++ Programming: From Fundamentals to Advanced**, Udemy (Jul 2026)
 
 ---
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=AmrAzzam2004&label=Profile%20Views&color=58A6FF&style=flat-square" alt="Profile Views" />
-
-<!-- Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
-
-*⭐ If you find my work interesting, consider giving my repos a star!*
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=AmrAzzam2004&show_icons=true&theme=tokyonight&hide_border=true)
 
 </div>
