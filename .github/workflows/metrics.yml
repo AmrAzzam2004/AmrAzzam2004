@@ -45,3 +45,27 @@ jobs:
           base: ""
           plugin_achievements: yes
           plugin_achievements_display: compact
+
+      - name: HealthX contributors
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.contributors.healthx.svg
+          base: ""
+          template: repository
+          user: AmrAzzam2004
+          repo: HealthX
+          plugin_contributors: yes
+          plugin_contributors_head: main
+
+      - name: MediCue contributors
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.contributors.medicue.svg
+          base: ""
+          template: repository
+          user: omar230105409
+          repo: medicue
+          plugin_contributors: yes
+          plugin_contributors_head: main
